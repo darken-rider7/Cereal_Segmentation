@@ -1,0 +1,75 @@
+Cereal,Manufacturer,Calories,Protein,Fat,Sugars,Vitamins,Sugar_Cal_Pct,KMeans_Cluster,Hierarchical_Cluster,Protein_Cal_Pct,Fat_Cal_Pct,DBSCAN_Cluster,Segment
+100% Bran,Nabisco,70.0,4.0,1.0,6.0,25.0,34.285714285714285,0,1,22.857142857142858,12.857142857142856,0,Light & Lean
+100% Natural Bran,Quaker Oats,120.0,3.0,5.0,8.0,0.0,26.666666666666668,1,0,10.0,37.5,-1,Sweet Treats
+All-Bran,Kelloggs,70.0,4.0,1.0,5.0,25.0,28.57142857142857,0,1,22.857142857142858,12.857142857142856,0,Light & Lean
+All-Bran with Extra Fiber,Kelloggs,50.0,4.0,0.0,-8.881784197001252e-16,25.0,-7.105427357601002e-15,0,1,32.0,0.0,-1,Light & Lean
+Almond Delight,Ralston Purina,110.0,2.0,2.0,8.0,25.0,29.09090909090909,1,0,7.2727272727272725,16.363636363636363,0,Sweet Treats
+Apple Cinnamon Cheerios,General Mills,110.0,2.0,2.0,10.0,25.0,36.36363636363637,1,0,7.2727272727272725,16.363636363636363,0,Sweet Treats
+Apple Jacks,Kelloggs,110.0,2.0,0.0,14.0,25.0,50.90909090909091,1,0,7.2727272727272725,0.0,0,Sweet Treats
+Basic 4,General Mills,130.0,3.0,2.0,8.0,25.0,24.615384615384617,1,0,9.230769230769232,13.846153846153847,0,Sweet Treats
+Bran Chex,Ralston Purina,90.0,2.0,1.0,6.0,25.0,26.666666666666668,0,1,8.88888888888889,10.0,0,Light & Lean
+Bran Flakes,Post,90.0,3.0,0.0,5.0,25.0,22.22222222222222,0,1,13.333333333333334,0.0,0,Light & Lean
+Cap'n'Crunch,Quaker Oats,120.0,1.0,2.0,12.0,25.0,40.0,1,0,3.3333333333333335,15.0,0,Sweet Treats
+Cheerios,General Mills,110.0,6.0,2.0,1.0,25.0,3.6363636363636362,0,1,21.818181818181817,16.363636363636363,0,Light & Lean
+Cinnamon Toast Crunch,General Mills,120.0,1.0,3.0,9.0,25.0,30.0,1,0,3.3333333333333335,22.5,0,Sweet Treats
+Clusters,General Mills,110.0,3.0,2.0,7.0,25.0,25.454545454545453,1,0,10.909090909090908,16.363636363636363,0,Sweet Treats
+Cocoa Puffs,General Mills,110.0,1.0,1.0,13.0,25.0,47.27272727272727,1,0,3.6363636363636362,8.181818181818182,0,Sweet Treats
+Corn Chex,Ralston Purina,110.0,2.0,0.0,3.0,25.0,10.909090909090908,0,1,7.2727272727272725,0.0,0,Light & Lean
+Corn Flakes,Kelloggs,100.0,2.0,0.0,2.0,25.0,8.0,0,1,8.0,0.0,0,Light & Lean
+Corn Pops,Kelloggs,110.0,1.0,0.0,12.0,25.0,43.63636363636363,1,0,3.6363636363636362,0.0,0,Sweet Treats
+Count Chocula,General Mills,110.0,1.0,1.0,13.0,25.0,47.27272727272727,1,0,3.6363636363636362,8.181818181818182,0,Sweet Treats
+Cracklin' Oat Bran,Kelloggs,110.0,3.0,3.0,7.0,25.0,25.454545454545453,1,0,10.909090909090908,24.545454545454547,0,Sweet Treats
+Cream of Wheat (Quick),Nabisco,100.0,3.0,0.0,-8.881784197001252e-16,0.0,-3.552713678800501e-15,0,1,12.0,0.0,0,Light & Lean
+Crispix,Kelloggs,110.0,2.0,0.0,3.0,25.0,10.909090909090908,0,1,7.2727272727272725,0.0,0,Light & Lean
+Crispy Wheat & Raisins,General Mills,100.0,2.0,1.0,10.0,25.0,40.0,1,0,8.0,9.0,0,Sweet Treats
+Double Chex,Ralston Purina,100.0,2.0,0.0,5.0,25.0,20.0,0,1,8.0,0.0,0,Light & Lean
+Froot Loops,Kelloggs,110.0,2.0,1.0,13.0,25.0,47.27272727272727,1,0,7.2727272727272725,8.181818181818182,0,Sweet Treats
+Frosted Flakes,Kelloggs,110.0,1.0,0.0,11.0,25.0,40.0,1,0,3.6363636363636362,0.0,0,Sweet Treats
+Frosted Mini-Wheats,Kelloggs,100.0,3.0,0.0,7.0,25.0,28.000000000000004,0,1,12.0,0.0,0,Light & Lean
+Fruitful Bran,Kelloggs,120.0,3.0,0.0,12.0,25.0,40.0,1,0,10.0,0.0,0,Sweet Treats
+Fruity Pebbles,Post,110.0,1.0,1.0,12.0,25.0,43.63636363636363,1,0,3.6363636363636362,8.181818181818182,0,Sweet Treats
+Golden Crisp,Post,100.0,2.0,0.0,15.0,25.0,60.0,1,0,8.0,0.0,0,Sweet Treats
+Golden Grahams,General Mills,110.0,1.0,1.0,9.0,25.0,32.72727272727273,1,0,3.6363636363636362,8.181818181818182,0,Sweet Treats
+Grape Nuts Flakes,Post,100.0,3.0,1.0,5.0,25.0,20.0,0,1,12.0,9.0,0,Light & Lean
+Grape-Nuts,Post,110.0,3.0,0.0,3.0,25.0,10.909090909090908,0,1,10.909090909090908,0.0,0,Light & Lean
+Great Grains Pecan,Post,120.0,3.0,3.0,4.0,25.0,13.333333333333334,0,0,10.0,22.5,0,Light & Lean
+Honey Graham Ohs,Quaker Oats,120.0,1.0,2.0,11.0,25.0,36.666666666666664,1,0,3.3333333333333335,15.0,0,Sweet Treats
+Honey Nut Cheerios,General Mills,110.0,3.0,1.0,10.0,25.0,36.36363636363637,1,0,10.909090909090908,8.181818181818182,0,Sweet Treats
+Honey-comb,Post,110.0,1.0,0.0,11.0,25.0,40.0,1,0,3.6363636363636362,0.0,0,Sweet Treats
+Just Right Crunchy Nuggets,Kelloggs,110.0,2.0,1.0,6.0,100.0,21.818181818181817,2,2,7.2727272727272725,8.181818181818182,1,Fortified Powerhouse
+Just Right Fruit & Nut,Kelloggs,140.0,3.0,1.0,9.0,100.0,25.71428571428571,2,2,8.571428571428571,6.428571428571428,1,Fortified Powerhouse
+Kix,General Mills,110.0,2.0,1.0,3.0,25.0,10.909090909090908,0,1,7.2727272727272725,8.181818181818182,0,Light & Lean
+Life,Quaker Oats,100.0,4.0,2.0,6.0,25.0,24.0,0,1,16.0,18.0,0,Light & Lean
+Lucky Charms,General Mills,110.0,2.0,1.0,12.0,25.0,43.63636363636363,1,0,7.2727272727272725,8.181818181818182,0,Sweet Treats
+Maypo,American Home Food Products,100.0,4.0,1.0,3.0,25.0,12.0,0,1,16.0,9.0,0,Light & Lean
+Mueslix Crispy Blend,Kelloggs,160.0,3.0,2.0,13.0,25.0,32.5,1,0,7.5,11.25,0,Sweet Treats
+Multi-Grain Cheerios,General Mills,100.0,2.0,1.0,6.0,25.0,24.0,0,1,8.0,9.0,0,Light & Lean
+Nut&Honey Crunch,Kelloggs,120.0,2.0,1.0,9.0,25.0,30.0,1,0,6.666666666666667,7.5,0,Sweet Treats
+Nutri-Grain Almond-Raisin,Kelloggs,140.0,3.0,2.0,7.0,25.0,20.0,1,0,8.571428571428571,12.857142857142856,0,Sweet Treats
+Nutri-grain Wheat,Kelloggs,90.0,3.0,0.0,2.0,25.0,8.88888888888889,0,1,13.333333333333334,0.0,0,Light & Lean
+Oatmeal Raisin Crisp,General Mills,130.0,3.0,2.0,10.0,25.0,30.76923076923077,1,0,9.230769230769232,13.846153846153847,0,Sweet Treats
+Post Nat. Raisin Bran,Post,120.0,3.0,1.0,14.0,25.0,46.666666666666664,1,0,10.0,7.5,0,Sweet Treats
+Product 19,Kelloggs,100.0,3.0,0.0,3.0,100.0,12.0,2,2,12.0,0.0,1,Fortified Powerhouse
+Puffed Rice,Quaker Oats,50.0,1.0,0.0,-8.881784197001252e-16,0.0,-7.105427357601002e-15,0,1,8.0,0.0,0,Light & Lean
+Puffed Wheat,Quaker Oats,50.0,2.0,0.0,-8.881784197001252e-16,0.0,-7.105427357601002e-15,0,1,16.0,0.0,0,Light & Lean
+Quaker Oat Squares,Quaker Oats,100.0,4.0,1.0,6.0,25.0,24.0,0,1,16.0,9.0,0,Light & Lean
+Quaker Oatmeal,Quaker Oats,100.0,5.0,2.0,4.799999999999999,0.0,19.199999999999996,0,1,20.0,18.0,0,Light & Lean
+Raisin Bran,Kelloggs,120.0,3.0,1.0,12.0,25.0,40.0,1,0,10.0,7.5,0,Sweet Treats
+Raisin Nut Bran,General Mills,100.0,3.0,2.0,8.0,25.0,32.0,1,0,12.0,18.0,0,Sweet Treats
+Raisin Squares,Kelloggs,90.0,2.0,0.0,6.0,25.0,26.666666666666668,0,1,8.88888888888889,0.0,0,Light & Lean
+Rice Chex,Ralston Purina,110.0,1.0,0.0,2.0,25.0,7.2727272727272725,0,1,3.6363636363636362,0.0,0,Light & Lean
+Rice Krispies,Kelloggs,110.0,2.0,0.0,3.0,25.0,10.909090909090908,0,1,7.2727272727272725,0.0,0,Light & Lean
+Shredded Wheat,Nabisco,80.0,2.0,0.0,-8.881784197001252e-16,0.0,-4.440892098500626e-15,0,1,10.0,0.0,0,Light & Lean
+Shredded Wheat 'n'Bran,Nabisco,90.0,3.0,0.0,-8.881784197001252e-16,0.0,-3.947459643111668e-15,0,1,13.333333333333334,0.0,0,Light & Lean
+Shredded Wheat spoon size,Nabisco,90.0,3.0,0.0,-8.881784197001252e-16,0.0,-3.947459643111668e-15,0,1,13.333333333333334,0.0,0,Light & Lean
+Smacks,Kelloggs,110.0,2.0,1.0,15.0,25.0,54.54545454545454,1,0,7.2727272727272725,8.181818181818182,0,Sweet Treats
+Special K,Kelloggs,110.0,6.0,0.0,3.0,25.0,10.909090909090908,0,1,21.818181818181817,0.0,0,Light & Lean
+Strawberry Fruit Wheats,Nabisco,90.0,2.0,0.0,5.0,25.0,22.22222222222222,0,1,8.88888888888889,0.0,0,Light & Lean
+Total Corn Flakes,General Mills,110.0,2.0,1.0,3.0,100.0,10.909090909090908,2,2,7.2727272727272725,8.181818181818182,1,Fortified Powerhouse
+Total Raisin Bran,General Mills,140.0,3.0,1.0,14.0,100.0,40.0,2,2,8.571428571428571,6.428571428571428,1,Fortified Powerhouse
+Total Whole Grain,General Mills,100.0,3.0,1.0,3.0,100.0,12.0,2,2,12.0,9.0,1,Fortified Powerhouse
+Triples,General Mills,110.0,2.0,1.0,3.0,25.0,10.909090909090908,0,1,7.2727272727272725,8.181818181818182,0,Light & Lean
+Trix,General Mills,110.0,1.0,1.0,12.0,25.0,43.63636363636363,1,0,3.6363636363636362,8.181818181818182,0,Sweet Treats
+Wheat Chex,Ralston Purina,100.0,3.0,1.0,3.0,25.0,12.0,0,1,12.0,9.0,0,Light & Lean
+Wheaties,General Mills,100.0,3.0,1.0,3.0,25.0,12.0,0,1,12.0,9.0,0,Light & Lean
+Wheaties Honey Gold,General Mills,110.0,2.0,1.0,8.0,25.0,29.09090909090909,1,0,7.2727272727272725,8.181818181818182,0,Sweet Treats

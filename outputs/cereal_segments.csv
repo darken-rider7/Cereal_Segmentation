@@ -1,0 +1,75 @@
+Cereal,Manufacturer,Segment,DBSCAN_Outlier,Silhouette,Calories,Protein,Fat,Sugars,Vitamins,Sugar_Cal_Pct,Wellness_Index
+100% Bran,Nabisco,Light & Lean,False,0.145,70.0,4.0,1.0,6.0,25.0,34.286,55.432
+100% Natural Bran,Quaker Oats,Sweet Treats,True,0.159,120.0,3.0,5.0,8.0,0.0,26.667,27.303
+All-Bran,Kellogg's,Light & Lean,False,0.268,70.0,4.0,1.0,5.0,25.0,28.571,57.098
+All-Bran with Extra Fiber,Kellogg's,Light & Lean,True,0.413,50.0,4.0,0.0,0.0,25.0,0.0,69.25
+Almond Delight,Ralston Purina,Sweet Treats,False,0.335,110.0,2.0,2.0,8.0,25.0,29.091,34.462
+Apple Cinnamon Cheerios,General Mills,Sweet Treats,False,0.51,110.0,2.0,2.0,10.0,25.0,36.364,31.129
+Apple Jacks,Kellogg's,Sweet Treats,False,0.513,110.0,2.0,0.0,14.0,25.0,50.909,28.462
+Basic 4,General Mills,Sweet Treats,False,0.235,130.0,3.0,2.0,8.0,25.0,24.615,38.644
+Bran Chex,Ralston Purina,Light & Lean,False,0.08,90.0,2.0,1.0,6.0,25.0,26.667,41.614
+Bran Flakes,Post,Light & Lean,False,0.376,90.0,3.0,0.0,5.0,25.0,22.222,51.28
+Cap'n'Crunch,Quaker Oats,Sweet Treats,False,0.555,120.0,1.0,2.0,12.0,25.0,40.0,20.886
+Cheerios,General Mills,Light & Lean,False,0.298,110.0,6.0,2.0,1.0,25.0,3.636,70.129
+Cinnamon Toast Crunch,General Mills,Sweet Treats,False,0.377,120.0,1.0,3.0,9.0,25.0,30.0,23.886
+Clusters,General Mills,Sweet Treats,False,0.098,110.0,3.0,2.0,7.0,25.0,25.455,42.129
+Cocoa Puffs,General Mills,Sweet Treats,False,0.576,110.0,1.0,1.0,13.0,25.0,47.273,22.129
+Corn Chex,Ralston Purina,Light & Lean,False,0.462,110.0,2.0,0.0,3.0,25.0,10.909,46.795
+Corn Flakes,Kellogg's,Light & Lean,False,0.505,100.0,2.0,0.0,2.0,25.0,8.0,49.371
+Corn Pops,Kellogg's,Sweet Treats,False,0.502,110.0,1.0,0.0,12.0,25.0,43.636,25.795
+Count Chocula,General Mills,Sweet Treats,False,0.576,110.0,1.0,1.0,13.0,25.0,47.273,22.129
+Cracklin' Oat Bran,Kellogg's,Sweet Treats,False,0.142,110.0,3.0,3.0,7.0,25.0,25.455,40.129
+Cream of Wheat (Quick),Nabisco,Light & Lean,False,0.508,100.0,3.0,0.0,0.0,0.0,0.0,52.455
+Crispix,Kellogg's,Light & Lean,False,0.462,110.0,2.0,0.0,3.0,25.0,10.909,46.795
+Crispy Wheat & Raisins,General Mills,Sweet Treats,False,0.491,100.0,2.0,1.0,10.0,25.0,40.0,34.038
+Double Chex,Ralston Purina,Light & Lean,False,0.326,100.0,2.0,0.0,5.0,25.0,20.0,44.371
+Froot Loops,Kellogg's,Sweet Treats,False,0.586,110.0,2.0,1.0,13.0,25.0,47.273,28.129
+Frosted Flakes,Kellogg's,Sweet Treats,False,0.472,110.0,1.0,0.0,11.0,25.0,40.0,27.462
+Frosted Mini-Wheats,Kellogg's,Light & Lean,False,0.097,100.0,3.0,0.0,7.0,25.0,28.0,47.038
+Fruitful Bran,Kellogg's,Sweet Treats,False,0.428,120.0,3.0,0.0,12.0,25.0,40.0,36.886
+Fruity Pebbles,Post,Sweet Treats,False,0.575,110.0,1.0,1.0,12.0,25.0,43.636,23.795
+Golden Crisp,Post,Sweet Treats,False,0.465,100.0,2.0,0.0,15.0,25.0,60.0,27.705
+Golden Grahams,General Mills,Sweet Treats,False,0.414,110.0,1.0,1.0,9.0,25.0,32.727,28.795
+Grape Nuts Flakes,Post,Light & Lean,False,0.338,100.0,3.0,1.0,5.0,25.0,20.0,48.371
+Grape-Nuts,Post,Light & Lean,False,0.492,110.0,3.0,0.0,3.0,25.0,10.909,52.795
+Great Grains Pecan,Post,Light & Lean,False,0.131,120.0,3.0,3.0,4.0,25.0,13.333,44.22
+Honey Graham Ohs,Quaker Oats,Sweet Treats,False,0.531,120.0,1.0,2.0,11.0,25.0,36.667,22.553
+Honey Nut Cheerios,General Mills,Sweet Treats,False,0.414,110.0,3.0,1.0,10.0,25.0,36.364,39.129
+Honey-comb,Post,Sweet Treats,False,0.472,110.0,1.0,0.0,11.0,25.0,40.0,27.462
+Just Right Crunchy Nuggets,Kellogg's,Fortified Powerhouse,False,0.55,110.0,2.0,1.0,6.0,100.0,21.818,58.545
+Just Right Fruit & Nut,Kellogg's,Fortified Powerhouse,False,0.435,140.0,3.0,1.0,9.0,100.0,25.714,56.818
+Kix,General Mills,Light & Lean,False,0.42,110.0,2.0,1.0,3.0,25.0,10.909,44.795
+Life,Quaker Oats,Light & Lean,False,0.125,100.0,4.0,2.0,6.0,25.0,24.0,50.705
+Lucky Charms,General Mills,Sweet Treats,False,0.585,110.0,2.0,1.0,12.0,25.0,43.636,29.795
+Maypo,American Home,Light & Lean,False,0.461,100.0,4.0,1.0,3.0,25.0,12.0,57.705
+Mueslix Crispy Blend,Kellogg's,Sweet Treats,False,0.405,160.0,3.0,2.0,13.0,25.0,32.5,27.583
+Multi-Grain Cheerios,General Mills,Light & Lean,False,0.088,100.0,2.0,1.0,6.0,25.0,24.0,40.705
+Nut&Honey Crunch,Kellogg's,Sweet Treats,False,0.4,120.0,2.0,1.0,9.0,25.0,30.0,33.886
+Nutri-Grain Almond-Raisin,Kellogg's,Sweet Treats,False,0.108,140.0,3.0,2.0,7.0,25.0,20.0,39.402
+Nutri-grain Wheat,Kellogg's,Light & Lean,False,0.542,90.0,3.0,0.0,2.0,25.0,8.889,56.28
+Oatmeal Raisin Crisp,General Mills,Sweet Treats,False,0.409,130.0,3.0,2.0,10.0,25.0,30.769,35.311
+Post Nat. Raisin Bran,Post,Sweet Treats,False,0.522,120.0,3.0,1.0,14.0,25.0,46.667,31.553
+Product 19,Kellogg's,Fortified Powerhouse,False,0.447,100.0,3.0,0.0,3.0,100.0,12.0,72.455
+Puffed Rice,Quaker Oats,Light & Lean,False,0.38,50.0,1.0,0.0,0.0,0.0,0.0,45.0
+Puffed Wheat,Quaker Oats,Light & Lean,False,0.432,50.0,2.0,0.0,0.0,0.0,0.0,51.0
+Quaker Oat Squares,Quaker Oats,Light & Lean,False,0.227,100.0,4.0,1.0,6.0,25.0,24.0,52.705
+Quaker Oatmeal,Quaker Oats,Light & Lean,False,0.234,100.0,5.0,2.0,4.8,0.0,19.2,52.455
+Raisin Bran,Kellogg's,Sweet Treats,False,0.508,120.0,3.0,1.0,12.0,25.0,40.0,34.886
+Raisin Nut Bran,General Mills,Sweet Treats,False,0.239,100.0,3.0,2.0,8.0,25.0,32.0,41.371
+Raisin Squares,Kellogg's,Light & Lean,False,0.17,90.0,2.0,0.0,6.0,25.0,26.667,43.614
+Rice Chex,Ralston Purina,Light & Lean,False,0.378,110.0,1.0,0.0,2.0,25.0,7.273,42.462
+Rice Krispies,Kellogg's,Light & Lean,False,0.462,110.0,2.0,0.0,3.0,25.0,10.909,46.795
+Shredded Wheat,Nabisco,Light & Lean,False,0.485,80.0,2.0,0.0,0.0,0.0,0.0,48.273
+Shredded Wheat 'n'Bran,Nabisco,Light & Lean,False,0.518,90.0,3.0,0.0,0.0,0.0,0.0,53.364
+Shredded Wheat spoon size,Nabisco,Light & Lean,False,0.518,90.0,3.0,0.0,0.0,0.0,0.0,53.364
+Smacks,Kellogg's,Sweet Treats,False,0.544,110.0,2.0,1.0,15.0,25.0,54.545,24.795
+Special K,Kellogg's,Light & Lean,False,0.321,110.0,6.0,0.0,3.0,25.0,10.909,70.795
+Strawberry Fruit Wheats,Nabisco,Light & Lean,False,0.317,90.0,2.0,0.0,5.0,25.0,22.222,45.28
+Total Corn Flakes,General Mills,Fortified Powerhouse,False,0.497,110.0,2.0,1.0,3.0,100.0,10.909,63.545
+Total Raisin Bran,General Mills,Fortified Powerhouse,False,0.135,140.0,3.0,1.0,14.0,100.0,40.0,48.485
+Total Whole Grain,General Mills,Fortified Powerhouse,False,0.487,100.0,3.0,1.0,3.0,100.0,12.0,70.455
+Triples,General Mills,Light & Lean,False,0.42,110.0,2.0,1.0,3.0,25.0,10.909,44.795
+Trix,General Mills,Sweet Treats,False,0.575,110.0,1.0,1.0,12.0,25.0,43.636,23.795
+Wheat Chex,Ralston Purina,Light & Lean,False,0.495,100.0,3.0,1.0,3.0,25.0,12.0,51.705
+Wheaties,General Mills,Light & Lean,False,0.495,100.0,3.0,1.0,3.0,25.0,12.0,51.705
+Wheaties Honey Gold,General Mills,Sweet Treats,False,0.278,110.0,2.0,1.0,8.0,25.0,29.091,36.462
